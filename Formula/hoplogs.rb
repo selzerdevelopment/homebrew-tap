@@ -2,28 +2,28 @@
 class Hoplogs < Formula
   desc "HopLogs from the terminal: status, incidents, pages, beacons and heartbeats"
   homepage "https://hoplogs.io"
-  version "2026.11.21.1"
+  version "2026.12.05.1"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://downloads.hoplogs.io/cli/v2026.11.21.1/hoplogs_2026.11.21.1_darwin_arm64.tar.gz"
-      sha256 "0f2800f6646b749ce3281a9775322a8010de52747a30c88c6819ec7eadfb8fb6"
+      url "https://downloads.hoplogs.io/cli/v2026.12.05.1/hoplogs_2026.12.05.1_darwin_arm64.tar.gz"
+      sha256 "fc277fbe1760f871506a17ba15fd6b490b8cb3eab81b35758b3ad31934dab2f3"
     else
-      url "https://downloads.hoplogs.io/cli/v2026.11.21.1/hoplogs_2026.11.21.1_darwin_amd64.tar.gz"
-      sha256 "cff9d9e5963f12c6a945ab4107ec33a37d3800fc1b44a3dfd844175a8743023b"
+      url "https://downloads.hoplogs.io/cli/v2026.12.05.1/hoplogs_2026.12.05.1_darwin_amd64.tar.gz"
+      sha256 "ebedd4a833cca67206c37a2f854931d1765adc1a3231b6c69c9bdba0b35d0a38"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://downloads.hoplogs.io/cli/v2026.11.21.1/hoplogs_2026.11.21.1_linux_arm64.tar.gz"
-      sha256 "17abeabc8e11c5b9a74f62014e97e889aca29705fd55efb86bef69d645c58eb4"
+      url "https://downloads.hoplogs.io/cli/v2026.12.05.1/hoplogs_2026.12.05.1_linux_arm64.tar.gz"
+      sha256 "2390b01354aa97e60e48a9594d8c55fba15336424d70790dd319302f2f40ee99"
     elsif Hardware::CPU.arm?
-      url "https://downloads.hoplogs.io/cli/v2026.11.21.1/hoplogs_2026.11.21.1_linux_armv7.tar.gz"
-      sha256 "09d8c5fcada789c8d6799d27ae56422c633abe31a3340f392a2e86ede3eb2750"
+      url "https://downloads.hoplogs.io/cli/v2026.12.05.1/hoplogs_2026.12.05.1_linux_armv7.tar.gz"
+      sha256 "216d11c17825e2b4241d159333968fff279dd93cc6598057f2c67a713de09be6"
     else
-      url "https://downloads.hoplogs.io/cli/v2026.11.21.1/hoplogs_2026.11.21.1_linux_amd64.tar.gz"
-      sha256 "8d82eb439728c00e605bbd37935a59a501dc74933e0ac20506f7958d41f924b6"
+      url "https://downloads.hoplogs.io/cli/v2026.12.05.1/hoplogs_2026.12.05.1_linux_amd64.tar.gz"
+      sha256 "c5a1982f2d79e3511ef26b96b0c5b6b937d9a4b2096aee84ca3bc398059ca0cd"
     end
   end
 
